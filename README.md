@@ -99,3 +99,28 @@ This task explains basic cloud monitoring, status checks, alert ideas, cost opti
 - AWS IAM Concepts
 - GitHub
 - Markdown Documentation
+## 11. Live Website Status Check
+
+The deployed Cloud Portfolio website was tested using Google Chrome Developer Tools (Network tab).
+
+### Actual Test Results
+
+| Monitoring Item | Actual Result |
+|---|---|
+| Website Availability | Accessible |
+| HTTP Status Code | 200 OK |
+| Request Type | Document |
+| Response Time | Approximately 383 ms |
+| Browser Cache | Disabled during test |
+
+### Observation
+
+The website returned HTTP 200 OK, confirming that the browser successfully received the requested webpage.
+
+A previous request returned HTTP 304 (Not Modified), which is a normal cache-related response.
+
+### Testing Tool
+- Google Chrome
+- Chrome Developer Tools
+- Network Monitoring
+- GitHub Pages
