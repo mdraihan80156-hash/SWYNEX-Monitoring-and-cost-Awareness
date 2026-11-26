@@ -186,5 +186,27 @@ Security is important for protecting cloud infrastructure.
 
 Monitoring, cost optimization and security practices help maintain reliable, secure and cost-effective cloud infrastructure.
 - Helps maintain budget control.
--
+-## 15. Cloud Monitoring Architecture
+
+The architecture represents the monitoring process
+for a cloud-based application.
+
+### Architecture Components
+
+1. Users access the cloud application.
+2. The application provides services through the internet.
+3. Monitoring checks website availability and resource status.
+4. Alerts notify administrators about possible issues.
+5. Cost control helps monitor cloud expenses.
+6. Security controls protect cloud resources.
+
+### Architecture Tools
+
+- Amazon CloudWatch
+- AWS IAM
+- AWS Budgets
+- GitHub Documentation
+
+Note: This architecture is a conceptual
+representation for learning purposes.
 -
