@@ -124,3 +124,67 @@ A previous request returned HTTP 304 (Not Modified), which is a normal cache-rel
 - Chrome Developer Tools
 - Network Monitoring
 - GitHub Pages
+- ## 12. Alert Management
+
+Alerts help administrators identify problems in cloud resources.
+
+### Simple Alert Ideas
+
+1. Website Down Alert:
+   Generate an alert when the website becomes unavailable.
+
+2. High CPU Usage Alert:
+   Generate an alert when CPU usage exceeds 80%.
+
+3. High Memory Usage Alert:
+   Generate an alert when memory usage exceeds 85%.
+
+4. Server Error Alert:
+   Monitor HTTP 500 errors and notify the administrator.
+
+### Alert Notification Method
+
+Email notifications can be used to inform administrators about important problems.
+
+### Monitoring Tool
+- Amazon CloudWatch (concept)
+- Website HTTP status monitoring
+- Email notifications## 13. Cloud Cost Optimization
+
+Cloud cost optimization helps reduce unnecessary expenses.
+
+### Cost Optimization Checklist
+
+- Use only the required cloud resources.
+- Stop unused virtual machines.
+- Monitor storage usage.
+- Delete unnecessary resources.
+- Set monthly budget alerts.
+- Review cloud billing regularly.
+- Select suitable instance sizes.
+
+### Benefits
+
+- Reduces cloud expenses.
+- Avoids unnecessary resource usage.
+- Improves resource management.## 14. Security and Access-Control Checklist
+
+Security is important for protecting cloud infrastructure.
+
+### Security Checklist
+
+- Use strong passwords.
+- Enable multi-factor authentication.
+- Follow the principle of least privilege.
+- Use AWS IAM roles and policies.
+- Avoid sharing account credentials.
+- Restrict unnecessary network access.
+- Review user permissions regularly.
+- Protect sensitive information.
+
+### Conclusion
+
+Monitoring, cost optimization and security practices help maintain reliable, secure and cost-effective cloud infrastructure.
+- Helps maintain budget control.
+-
+-
