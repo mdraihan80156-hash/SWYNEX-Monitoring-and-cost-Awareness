@@ -1,4 +1,18 @@
 SWYNEX Monitoring and Cost Awareness
+## Project Overview
+
+This project demonstrates fundamental cloud monitoring,
+status verification, alert management, cost awareness,
+and security best practices.
+
+The deployed website was tested using Chrome Developer
+Tools, and an HTTP 200 OK response was observed.
+
+**Project Type:** Cloud Computing Internship Task
+
+**Organization:** SWYNEX Technologies
+
+**Documentation:** GitHub
 
 1. Introduction
 
